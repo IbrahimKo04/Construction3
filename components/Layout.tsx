@@ -57,14 +57,14 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             <div className="relative w-10 h-10 md:w-12 md:h-12 flex items-center justify-center">
                <div className="absolute inset-0 bg-primary/20 rounded-lg transform rotate-45 group-hover:rotate-90 transition-transform duration-500"></div>
                <div className="absolute inset-0 border border-primary/50 rounded-lg transform -rotate-12 group-hover:rotate-0 transition-transform duration-500"></div>
-               <span className="font-bold text-primary text-xl relative z-10">A</span>
+               <span className="font-bold text-primary text-xl relative z-10">M</span>
             </div>
             <div className="flex flex-col">
               <span className="text-xl md:text-2xl font-black font-heading tracking-tighter text-white leading-none group-hover:text-primary transition-colors duration-300">
-                APEX
+                MAKEOVER
               </span>
               <span className="text-[10px] md:text-xs font-bold text-gray-400 tracking-[0.3em] uppercase leading-none">
-                Civil & Construction
+                 Construction
               </span>
             </div>
           </Link>
@@ -136,7 +136,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
             <div className="space-y-6">
-               <h3 className="text-2xl font-black font-heading text-white">APEX<span className="text-primary">.</span></h3>
+               <h3 className="text-2xl font-black font-heading text-white">MAKEOVER<span className="text-primary">.</span></h3>
                <p className="text-gray-500 text-sm leading-relaxed">
                   Breaking boundaries in civil engineering. We build the impossible.
                </p>
@@ -181,7 +181,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             </div>
           </div>
           <div className="flex flex-col md:flex-row justify-between items-center text-gray-600 text-xs pt-8 border-t border-white/5">
-             <p>&copy; 2024 Apex Civil. All Rights Reserved.</p>
+             <p>&copy; 2024 MAKEOVER. All Rights Reserved.</p>
              <p>Designed with Vision.</p>
           </div>
         </div>

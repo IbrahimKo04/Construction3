@@ -32,7 +32,7 @@ const Enquiry: React.FC = () => {
                   </div>
                   <div className="border-t border-white/10 pt-8">
                      <span className="text-gray-500 uppercase tracking-widest block mb-2">Contact</span>
-                     <p className="text-white text-lg">hello@apexcivil.com</p>
+                     <p className="text-white text-lg">hello@makeover.com</p>
                      <p className="text-white text-lg">+1 (555) 000-0000</p>
                   </div>
                </div>

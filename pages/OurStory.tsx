@@ -10,13 +10,13 @@ const OurStory: React.FC = () => {
       <div className="pt-32 px-6 pb-20">
          <div className="container mx-auto">
             <h1 className="text-5xl md:text-8xl font-black font-heading text-white mb-12 opacity-90">
-               THE <br /> APEX <br /> LEGACY
+               THE <br /> MAKEOVER <br /> LEGACY
             </h1>
             
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-32">
                <div className="text-xl md:text-2xl text-gray-300 leading-relaxed font-light">
                   <p className="mb-8">
-                     We don't just pour concrete. We pour our soul into the very fabric of the city. For over two decades, Apex has been the silent force behind the region's most iconic structures.
+                     We don't just pour concrete. We pour our soul into the very fabric of the city. For over two decades, Makeover has been the silent force behind the region's most iconic structures.
                   </p>
                   <p>
                      Founded on the principles of integrity and innovation, we have grown from a small family operation to a tier-one infrastructure partner.
